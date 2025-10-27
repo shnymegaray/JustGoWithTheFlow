@@ -1,0 +1,21 @@
+[gd_scene load_steps=7 format=3 uid="uid://jnqm308fv4mn"]
+
+[ext_resource type="Script" uid="uid://dh264uovpni7p" path="res://scripts/Main.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/Ribbon.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://dipvrtbfnhwsu" path="res://scenes/Player.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/HUD.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://diehl8sp7awgp" path="res://assets/CombinedBackground.png" id="5_c01mt"]
+[ext_resource type="Script" uid="uid://bvu0pj043g5sv" path="res://scripts/Background2D.gd" id="6_nxtc6"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1")
+
+[node name="FlowRibbon" parent="." instance=ExtResource("3")]
+
+[node name="Player" parent="." instance=ExtResource("4")]
+
+[node name="HUD" parent="." instance=ExtResource("5")]
+
+[node name="Background" type="Sprite2D" parent="."]
+texture = ExtResource("5_c01mt")
+script = ExtResource("6_nxtc6")

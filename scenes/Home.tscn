@@ -1,0 +1,85 @@
+[gd_scene load_steps=3 format=3 uid="uid://mofenpm4coln"]
+
+[ext_resource type="Script" uid="uid://dxcjkf0wi58ih" path="res://scripts/Home.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://ccm3u6pi01yc4" path="res://7481714.jpg" id="2_d52sk"]
+
+[node name="Home" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2")
+
+[node name="BG" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_d52sk")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="PanelContainer" parent="Center"]
+custom_minimum_size = Vector2(900, 420)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="VBox" type="VBoxContainer" parent="Center/Card"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 28
+alignment = 1
+
+[node name="Title" type="Label" parent="Center/Card/VBox"]
+custom_minimum_size = Vector2(0, 90)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 1
+text = "Just Go with the Flow"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonsGrid" type="GridContainer" parent="Center/Card/VBox"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/h_separation = 24
+theme_override_constants/v_separation = 16
+columns = 2
+
+[node name="Btn1m" type="Button" parent="Center/Card/VBox/ButtonsGrid"]
+custom_minimum_size = Vector2(320, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "1 Minute"
+
+[node name="Btn2m" type="Button" parent="Center/Card/VBox/ButtonsGrid"]
+custom_minimum_size = Vector2(320, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "2 Minutes"
+
+[node name="Btn5m" type="Button" parent="Center/Card/VBox/ButtonsGrid"]
+custom_minimum_size = Vector2(320, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "5 Minutes"
+
+[node name="BtnFree" type="Button" parent="Center/Card/VBox/ButtonsGrid"]
+custom_minimum_size = Vector2(320, 80)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Free Play"
