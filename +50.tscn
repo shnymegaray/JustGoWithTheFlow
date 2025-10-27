@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3 uid="uid://ci1rrp1by85ok"]
+
+[ext_resource type="Texture2D" uid="uid://deit81mrdfo3q" path="res://assets/+50.png" id="2_ex5oc"]
+[ext_resource type="Script" uid="uid://273fl027pm67" path="res://+50.gd" id="2_uw7ef"]
+
+[node name="+50" type="Area2D"]
+script = ExtResource("2_uw7ef")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(342, 303)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_ex5oc")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+position = Vector2(342, 303)
+scale = Vector2(0.1, 0.1)
+polygon = PackedVector2Array(-290, -228.1, -290, -226.29999, -292, -225.20001, -292, -68, -452, -66, -452, -31.200012, -448.8, -28, -292, -28, -290, 129, -290, 132.09998, -252, 129.90002, -252, -28.100006, -95, -30, -91.899994, -30, -94.100006, -68, -252, -68, -252, -225.9)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="."]
+position = Vector2(342, 303)
+scale = Vector2(0.1, 0.1)
+polygon = PackedVector2Array(-34, -228, -34, -226.29999, -36, -225.20001, -36, -195.9, -68, -193.9, -68, -63.200012, -64.79999, -60, -35.899994, -60, -34, -30.899994, -34, -28, 60, -28, 60, 1.9000244, 92, 3.7999878, 92, 124, -36, 126, -36, 160.79999, -32.799988, 164, 96.79999, 164, 100, 160.79999, 100, 131.79999, 129.09998, 130, 132, 130, 132, -0.7999878, 128.79999, -4, 100, -4, 100, -32.799988, 96.79999, -36, 67.900024, -36, 65.900024, -68, -28, -68, -28, -188.1, 132, -190, 132, -226)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="."]
+position = Vector2(342, 303)
+scale = Vector2(0.1, 0.1)
+polygon = PackedVector2Array(222, -228, 222, -226.29999, 220, -225.20001, 220, -195.9, 188, -193.9, 188, -163.9, 156, -161.9, 156, 96.79999, 159.20001, 100, 188, 100, 188, 128.79999, 191.20001, 132, 220.09998, 132, 222, 161.09998, 222, 164, 352.8, 164, 356, 160.79999, 356, 132, 384.8, 132, 388, 128.79999, 388, 99.79999, 417.09998, 98, 420, 98, 420, -160.79999, 416.8, -164, 388, -164, 388, -192.79999, 384.8, -196, 355.90002, -196, 354, -225.1, 354, -228)

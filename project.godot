@@ -1,0 +1,42 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="App"
+run/main_scene="uid://mofenpm4coln"
+config/features=PackedStringArray("4.5", "Mobile")
+config/icon="res://assets/icon.svg"
+
+[audio]
+
+buses/channel_disable_threshold_db=-80.0
+buses/channel_disable_time=0.0
+
+[autoload]
+
+Gamestate="*res://scripts/GameState.gd"
+ColorCycle="*res://scripts/ColorCycle.gd"
+PickupStyle="*res://scripts/PickupStyle.gd"
+AudioDirector="*res://audio/AudioDirector.tscn"
+
+[display]
+
+window/size/mode=3
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.26856107, 0.049657024, 0.61200076, 1)
+2d/snap/snap_2d_transforms_to_pixel=true
+2d/snap/snap_2d_vertices_to_pixel=true

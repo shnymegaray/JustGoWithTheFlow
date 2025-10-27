@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3 uid="uid://dsmu0ifgq04j4"]
+
+[ext_resource type="Script" uid="uid://cuqelrxouowsi" path="res://+10.gd" id="2_iipr3"]
+[ext_resource type="Texture2D" uid="uid://cvkx7ccdf4y23" path="res://assets/+10.png" id="2_py71k"]
+
+[node name="+10" type="Area2D"]
+script = ExtResource("2_iipr3")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(444, 343)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_py71k")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+position = Vector2(444, 343)
+scale = Vector2(0.1, 0.1)
+polygon = PackedVector2Array(-290, -228.1, -290, -226.29999, -292, -225.20001, -292, -68, -452, -66, -452, -31.200012, -448.8, -28, -292, -28, -290, 129, -290, 132.09998, -252, 129.90002, -252, -28.100006, -95, -30, -91.899994, -30, -94.100006, -68, -252, -68, -252, -225.9)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="."]
+position = Vector2(444, 343)
+scale = Vector2(0.1, 0.1)
+polygon = PackedVector2Array(-34, -228.1, -34, -226.29999, -36, -225.20001, -36, 162, 4, 162, 4, -225.9)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="."]
+position = Vector2(444, 343)
+scale = Vector2(0.1, 0.1)
+polygon = PackedVector2Array(126, -228, 126, -226.29999, 124, -225.20001, 124, -195.9, 92, -193.9, 92, -163.9, 60, -161.9, 60, 96.79999, 63.200012, 100, 92, 100, 92, 128.79999, 95.20001, 132, 124.099976, 132, 126, 161.09998, 126, 164, 256.8, 164, 260, 160.79999, 260, 132, 288.8, 132, 292, 128.79999, 292, 99.79999, 321.09998, 98, 324, 98, 324, -160.79999, 320.8, -164, 292, -164, 292, -192.79999, 288.8, -196, 259.90002, -196, 258, -225.1, 258, -228)
